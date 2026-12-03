@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.10.8] - 2026-12-03
+
+### Changed
+
+- The issue-capture annotation editor uses a newer version of its canvas library (Konva 10.11). Holding Shift while you rotate a shape now snaps it in 15-degree steps, and a rotation started off the handle center follows the pointer.
+
 ## [0.10.7] - 2026-11-13
 
 ### Changed
