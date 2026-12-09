@@ -69,10 +69,10 @@
 		"smol-toml": "^1.9.0",
 		"test-exclude": "^8.0.0",
 		"zod": "^4.6.6",
-		"minimatch@9": "^11.0.8",
-		"minimatch@10": "^11.0.8",
+		"minimatch@9": "^11.0.10",
+		"minimatch@10": "^11.0.10",
 		"type-coverage-core": {
-			"minimatch": "^11.0.8"
+			"minimatch": "^11.0.10"
 		},
 		"cross-spawn": "^7.1.0"
 	}
